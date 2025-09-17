@@ -1,0 +1,32 @@
+{
+    "status": "ok",
+    "totalResults": 2,
+    "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "Yahoo Entertainment"
+        },
+        "author": "Ian Casselberry",
+        "title": "NBA playoffs: Jalen Brunson scores 40, leading Knicks to 1st-round series win over Pistons - Yahoo Sports",
+        "description": "The Knicks will face the Celtics in the Eastern Conference semifinals.",
+        "url": "https://sports.yahoo.com/nba/article/nba-playoffs-jalen-brunson-hits-game-winning-3-pointer-to-close-out-knicks-first-round-series-win-over-pistons-023119818.html",
+        "urlToImage": "https://s.yimg.com/ny/api/res/1.2/mV18cqXJTRgeVMq5xOItZg--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyMDA7aD03NjI7Y2Y9d2VicA--/https://s.yimg.com/os/creatr-uploaded-images/2025-04/742da6d0-239a-11f0-bfbf-f875f294e3ea",
+        "publishedAt": "2025-05-02T02:42:00Z",
+        "content": "Jalen Brunson's 3-pointer from the top of the arc with 4.3 seconds remaining in regulation lifted the New York Knicks to a 116-113 win over the Detroit Pistons in Game 6 of their first-round NBA play… [+3903 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "CBS Sports"
+        },
+        "author": "",
+        "title": "Ranking the AFC following the 2025 NFL Draft: Ravens best Chiefs for top spot; Cam Ward not enough for Titans - CBS Sports",
+        "description": "Power rankings for the 16 AFC teams following the draft",
+        "url": "https://www.cbssports.com/nfl/news/ranking-the-afc-following-the-2025-nfl-draft-ravens-best-chiefs-for-top-spot-cam-ward-not-enough-for-titans/",
+        "urlToImage": "https://sportshub.cbsistatic.com/i/r/2025/05/01/5b087114-6ac6-428c-beb3-f220c4fe91c9/thumbnail/1200x675/06ea8aba16e2ca7162d444e480dc3a11/ravens-jpeg.jpg",
+        "publishedAt": "2025-05-01T14:58:12Z",
+        "content": "Now that the 2025 NFL Draft has concluded, we can start examining how all 32 NFL teams have changed over the past few months. Mike Vrabel's New England Patriots are going to look very different in 20… [+9577 chars]"
+      }
+    ]
+  }
